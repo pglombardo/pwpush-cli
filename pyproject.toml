@@ -55,7 +55,7 @@ black = {version = ">=26.10.1", allow-prereleases = true}
 darglint = "^1.8.0"
 filelock = ">=4.1.0"
 isort = {extras = ["colors"], version = "^9.0.2"}
-mypy = "^2.4"
+mypy = "^2.5"
 mypy-extensions = "^1.2.0"
 pre-commit = "^4.6.2"
 pydocstyle = "^6.1.1"
